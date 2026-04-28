@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Santhosh B – Full Stack Developer & AI Engineer. Portfolio showcasing projects, skills, and achievements." />
+  <title>Santhosh B | Full Stack & AI Engineer</title>
+
+  <!-- Google Fonts: Clash Display + DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       CURSOR (custom cursor dot)
+  ============================================================ -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ============================================================
+       LOADER
+  ============================================================ -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <span class="loader-text">SB</span>
+      <div class="loader-bar"><div class="loader-progress" id="loaderProgress"></div></div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       NAVBAR
+  ============================================================ -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="nav-logo">
+      <span class="logo-bracket">&lt;</span>SB<span class="logo-bracket">/&gt;</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home"          class="nav-link" data-section="home">Home</a>
+      <a href="#about"         class="nav-link" data-section="about">About</a>
+      <a href="#skills"        class="nav-link" data-section="skills">Skills</a>
+      <a href="#projects"      class="nav-link" data-section="projects">Projects</a>
+      <a href="#achievements"  class="nav-link" data-section="achievements">Achievements</a>
+      <a href="#timeline"      class="nav-link" data-section="timeline">Journey</a>
+      <a href="#contact"       class="nav-link" data-section="contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <!-- Theme Toggle -->
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fas fa-sun" id="themeIcon"></i>
+      </button>
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section class="hero" id="home">
+    <!-- Background grid -->
+    <div class="hero-grid"></div>
+    <!-- Orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <div class="hero-content">
+      <div class="hero-tag reveal-up">
+        <span class="tag-dot"></span>
+        Available for Opportunities
+      </div>
+
+      <h1 class="hero-name reveal-up delay-1">
+        Santhosh<br /><span class="name-accent">Balaji</span>
+      </h1>
+
+      <div class="hero-roles reveal-up delay-2">
+        <span class="roles-static">I build </span>
+        <span class="typing-wrapper">
+          <span id="typingText" class="typing-text"></span>
+          <span class="typing-cursor">|</span>
+        </span>
+      </div>
+
+      <p class="hero-sub reveal-up delay-3">
+        Full Stack Developer &amp; AI Engineer crafting scalable systems that merge intelligent design with high-performance engineering — from web apps to RAG-powered AI solutions.
+      </p>
+
+      <div class="hero-cta reveal-up delay-4">
+        <a href="#projects" class="btn btn-primary">
+          View My Work <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#contact" class="btn btn-ghost">
+          Let's Connect <i class="fas fa-paper-plane"></i>
+        </a>
+        <a href="santhosh_resume.pdf" download class="btn btn-outline">
+          <i class="fas fa-download"></i> Resume
+        </a>
+      </div>
+
+      <div class="hero-stats reveal-up delay-5">
+        <div class="stat">
+          <span class="stat-num" data-target="3">0</span><span class="stat-num">+</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="2">0</span><span class="stat-num">+</span>
+          <span class="stat-label">Hackathon Wins</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="5">0</span><span class="stat-num">+</span>
+          <span class="stat-label">Certifications</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero scroll indicator -->
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ABOUT SECTION
+  ============================================================ -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+
+      <div class="about-grid">
+        <!-- Left: Visual card -->
+        <div class="about-visual reveal-left">
+          <div class="about-card">
+            <div class="about-avatar">
+              <div class="avatar-ring"></div>
+              <div class="avatar-inner">
+                <span class="avatar-initials">SB</span>
+              </div>
+            </div>
+            <div class="about-card-info">
+              <h3>Santhosh B</h3>
+              <p>IT Undergraduate @ PSNA CET</p>
+              <div class="about-badges">
+                <span class="badge"><i class="fas fa-map-marker-alt"></i> Tamil Nadu, India</span>
+                <span class="badge"><i class="fas fa-graduation-cap"></i> B.Tech IT, 2027</span>
+                <span class="badge badge-green"><i class="fas fa-circle"></i> Open to Work</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Text content -->
+        <div class="about-content reveal-right">
+          <p class="about-intro">
+            I'm a passionate Information Technology undergraduate with a deep focus on <strong>Full Stack Development</strong> and <strong>Artificial Intelligence</strong>. I thrive at the intersection of elegant engineering and intelligent systems.
+          </p>
+          <p class="about-body">
+            From building <strong>AI-powered face recognition systems</strong> with 98% accuracy to architecting <strong>RAG-based medical chatbots</strong> processing 1.3GB+ datasets — I engineer solutions that solve real problems at scale. I've competed in top national hackathons, winning at VIT Chennai and reaching the Top 10 at VIT Vellore.
+          </p>
+          <p class="about-body">
+            My technical stack spans Java, Python, and the full JavaScript ecosystem, while my leadership experience as Executive Secretary of the Dramatics Club reflects my belief that great engineering requires both technical depth and human collaboration.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <i class="fas fa-rocket"></i>
+              <span>Performance-first engineering — every system I build targets measurable impact</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-brain"></i>
+              <span>AI/ML integration expert — RAG, NLP, vector search, and computer vision</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fas fa-users"></i>
+              <span>Collaborative leader — organized 5+ major events, led cross-functional teams</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SKILLS SECTION
+  ============================================================ -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Toolbox</span>
+        <h2 class="section-title">Technical Skills</h2>
+      </div>
+
+      <div class="skills-grid">
+
+        <!-- Languages -->
+        <div class="skill-category reveal-up delay-1">
+          <div class="skill-cat-header">
+            <i class="fas fa-code skill-cat-icon"></i>
+            <h3>Languages</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item" data-skill="Java" data-level="88">
+              <div class="skill-info"><span>Java</span><span class="skill-pct">88%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-item" data-skill="Python" data-level="85">
+              <div class="skill-info"><span>Python</span><span class="skill-pct">85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item" data-skill="JavaScript" data-level="90">
+              <div class="skill-info"><span>JavaScript</span><span class="skill-pct">90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-item" data-skill="SQL" data-level="80">
+              <div class="skill-info"><span>SQL</span><span class="skill-pct">80%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Frontend -->
+        <div class="skill-category reveal-up delay-2">
+          <div class="skill-cat-header">
+            <i class="fas fa-palette skill-cat-icon"></i>
+            <h3>Frontend</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info"><span>React.js</span><span class="skill-pct">87%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="87"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>HTML/CSS</span><span class="skill-pct">92%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Figma / AdobeXD</span><span class="skill-pct">78%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="skill-category reveal-up delay-3">
+          <div class="skill-cat-header">
+            <i class="fas fa-server skill-cat-icon"></i>
+            <h3>Backend</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info"><span>Node.js / Express</span><span class="skill-pct">86%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="86"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Flask</span><span class="skill-pct">82%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Spring Boot</span><span class="skill-pct">74%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="74"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>REST APIs</span><span class="skill-pct">89%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="89"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Databases -->
+        <div class="skill-category reveal-up delay-4">
+          <div class="skill-cat-header">
+            <i class="fas fa-database skill-cat-icon"></i>
+            <h3>Databases</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info"><span>MySQL</span><span class="skill-pct">84%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="84"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>MongoDB</span><span class="skill-pct">82%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Firebase</span><span class="skill-pct">75%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- AI/ML -->
+        <div class="skill-category reveal-up delay-5">
+          <div class="skill-cat-header">
+            <i class="fas fa-robot skill-cat-icon"></i>
+            <h3>AI / ML</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info"><span>NLP & Vector Search</span><span class="skill-pct">80%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>RAG Architecture</span><span class="skill-pct">78%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Computer Vision</span><span class="skill-pct">76%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="76"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-category reveal-up delay-6">
+          <div class="skill-cat-header">
+            <i class="fas fa-tools skill-cat-icon"></i>
+            <h3>Tools & Methods</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Git / GitHub</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">Postman</span>
+            <span class="skill-tag">Eclipse IDE</span>
+            <span class="skill-tag">Agile</span>
+            <span class="skill-tag">Linux (RH)</span>
+            <span class="skill-tag">UI/UX Design</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PROJECTS SECTION
+  ============================================================ -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">What I've Built</span>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="project-card reveal-up delay-1">
+          <div class="project-header">
+            <div class="project-icon-wrap">
+              <i class="fas fa-user-check project-icon"></i>
+            </div>
+            <div class="project-links">
+              <a href="#" class="proj-link" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" class="proj-link" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Face Recognition Attendance System</h3>
+            <p class="project-desc">
+              An end-to-end AI-powered attendance management platform that eliminates manual check-ins. Leverages real-time face detection and identity verification with a robust Flask backend and secure MySQL integration.
+            </p>
+            <div class="project-metrics">
+              <div class="metric"><span class="metric-val">98%</span><span class="metric-label">Detection Accuracy</span></div>
+              <div class="metric"><span class="metric-val">80%</span><span class="metric-label">Less Manual Effort</span></div>
+              <div class="metric"><span class="metric-val">500+</span><span class="metric-label">User Records</span></div>
+            </div>
+            <ul class="project-features">
+              <li>Real-time face capture, processing, and identity verification pipeline</li>
+              <li>RESTful API architecture for streamlined attendance operations</li>
+              <li>Secure MySQL database managing 500+ user profiles efficiently</li>
+              <li>Automated report generation with attendance analytics dashboard</li>
+            </ul>
+          </div>
+          <div class="project-stack">
+            <span class="stack-tag">HTML/CSS/JS</span>
+            <span class="stack-tag">Flask</span>
+            <span class="stack-tag">Python</span>
+            <span class="stack-tag">MySQL</span>
+            <span class="stack-tag">OpenCV</span>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card reveal-up delay-2">
+          <div class="project-header">
+            <div class="project-icon-wrap">
+              <i class="fas fa-tasks project-icon"></i>
+            </div>
+            <div class="project-links">
+              <a href="#" class="proj-link" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" class="proj-link" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Collaborative Task Management App</h3>
+            <p class="project-desc">
+              A production-ready full-stack project management platform enabling real-time team collaboration. Features dynamic dashboards, live task tracking, and a high-throughput Node.js backend built for scale.
+            </p>
+            <div class="project-metrics">
+              <div class="metric"><span class="metric-val">10+</span><span class="metric-label">Concurrent Users</span></div>
+              <div class="metric"><span class="metric-val">1000+</span><span class="metric-label">Activities/Day</span></div>
+              <div class="metric"><span class="metric-val">30%</span><span class="metric-label">Productivity Boost</span></div>
+            </div>
+            <ul class="project-features">
+              <li>Real-time task assignment and progress tracking with live sync</li>
+              <li>Interactive dashboards with visual workflow management</li>
+              <li>Scalable REST APIs handling 1000+ concurrent user activities</li>
+              <li>Optimized UI/UX resulting in a measurable 30% productivity increase</li>
+            </ul>
+          </div>
+          <div class="project-stack">
+            <span class="stack-tag">React.js</span>
+            <span class="stack-tag">Node.js</span>
+            <span class="stack-tag">Express.js</span>
+            <span class="stack-tag">MongoDB</span>
+            <span class="stack-tag">Socket.io</span>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card project-card--featured reveal-up delay-3">
+          <div class="project-featured-label">Featured</div>
+          <div class="project-header">
+            <div class="project-icon-wrap">
+              <i class="fas fa-stethoscope project-icon"></i>
+            </div>
+            <div class="project-links">
+              <a href="#" class="proj-link" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" class="proj-link" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Medical AI Chatbot (RAG Architecture)</h3>
+            <p class="project-desc">
+              A context-aware medical intelligence system built on Retrieval-Augmented Generation. Processes a 1.3GB+ medical knowledge base using semantic vector search to deliver precise, high-confidence medical responses at scale.
+            </p>
+            <div class="project-metrics">
+              <div class="metric"><span class="metric-val">1.3GB+</span><span class="metric-label">Dataset Indexed</span></div>
+              <div class="metric"><span class="metric-val">40%</span><span class="metric-label">Faster Responses</span></div>
+              <div class="metric"><span class="metric-val">RAG</span><span class="metric-label">Architecture</span></div>
+            </div>
+            <ul class="project-features">
+              <li>RAG pipeline with semantic vector indexing on 1.3GB+ medical corpus</li>
+              <li>NLP-driven query understanding for complex clinical terminology</li>
+              <li>40% improvement in response accuracy via optimized vector retrieval</li>
+              <li>Scalable microservice design for high-throughput medical query processing</li>
+            </ul>
+          </div>
+          <div class="project-stack">
+            <span class="stack-tag">Python</span>
+            <span class="stack-tag">NLP</span>
+            <span class="stack-tag">Vector DB</span>
+            <span class="stack-tag">RAG</span>
+            <span class="stack-tag">LangChain</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ACHIEVEMENTS & CERTIFICATIONS
+  ============================================================ -->
+  <section class="section achievements" id="achievements">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Recognition</span>
+        <h2 class="section-title">Achievements &amp; Certifications</h2>
+      </div>
+
+      <div class="ach-grid">
+
+        <!-- Hackathon Wins -->
+        <div class="ach-card ach-card--gold reveal-up delay-1">
+          <div class="ach-icon-wrap"><i class="fas fa-trophy"></i></div>
+          <div class="ach-content">
+            <span class="ach-label">2nd Prize</span>
+            <h3>Technovit'25 Hackathon</h3>
+            <p>VIT Chennai — Ranked 2nd out of 50+ competing teams with an innovative AI-driven solution</p>
+          </div>
+          <div class="ach-badge">🏆</div>
+        </div>
+
+        <div class="ach-card ach-card--silver reveal-up delay-2">
+          <div class="ach-icon-wrap"><i class="fas fa-medal"></i></div>
+          <div class="ach-content">
+            <span class="ach-label">Top 10 Finalist</span>
+            <h3>Hacknovation 2.0</h3>
+            <p>VIT Vellore — Recognized among top 10 nationally for innovative AI implementation</p>
+          </div>
+          <div class="ach-badge">🥈</div>
+        </div>
+
+        <div class="ach-card reveal-up delay-3">
+          <div class="ach-icon-wrap"><i class="fas fa-star"></i></div>
+          <div class="ach-content">
+            <span class="ach-label">Participant</span>
+            <h3>Yukta 2026 Symposium</h3>
+            <p>PSG Itech — Represented college at premier technical symposium</p>
+          </div>
+          <div class="ach-badge">⭐</div>
+        </div>
+
+        <div class="ach-card reveal-up delay-4">
+          <div class="ach-icon-wrap"><i class="fas fa-theater-masks"></i></div>
+          <div class="ach-content">
+            <span class="ach-label">Leadership</span>
+            <h3>Executive Secretary</h3>
+            <p>Dramatics Club — Organized and led 5+ major college events successfully</p>
+          </div>
+          <div class="ach-badge">🎭</div>
+        </div>
+
+      </div>
+
+      <!-- Certifications -->
+      <h3 class="cert-heading reveal-up">Certifications</h3>
+      <div class="cert-grid">
+        <div class="cert-card reveal-up delay-1">
+          <div class="cert-icon"><i class="fab fa-redhat"></i></div>
+          <div class="cert-info">
+            <h4>Red Hat Certified</h4>
+            <p>Linux Fundamentals (RH 104-RHA)</p>
+          </div>
+          <span class="cert-badge verified">Verified</span>
+        </div>
+        <div class="cert-card reveal-up delay-2">
+          <div class="cert-icon"><i class="fab fa-google"></i></div>
+          <div class="cert-info">
+            <h4>Google Developers Bootcamp</h4>
+            <p>GDC Chennai — 2025</p>
+          </div>
+          <span class="cert-badge">Participant</span>
+        </div>
+        <div class="cert-card reveal-up delay-3">
+          <div class="cert-icon"><i class="fas fa-network-wired"></i></div>
+          <div class="cert-info">
+            <h4>AI &amp; Networking Workshop</h4>
+            <p>Juniper Networks — NIT Trichy</p>
+          </div>
+          <span class="cert-badge">Trainee</span>
+        </div>
+        <div class="cert-card reveal-up delay-4">
+          <div class="cert-icon"><i class="fab fa-java"></i></div>
+          <div class="cert-info">
+            <h4>Comprehensive Java Programming</h4>
+            <p>Udemy — Full Course Certification</p>
+          </div>
+          <span class="cert-badge verified">Certified</span>
+        </div>
+        <div class="cert-card reveal-up delay-5">
+          <div class="cert-icon"><i class="fas fa-leaf"></i></div>
+          <div class="cert-info">
+            <h4>MongoDB Fundamentals</h4>
+            <p>MongoDB University — Official Certification</p>
+          </div>
+          <span class="cert-badge verified">Certified</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TIMELINE: EDUCATION & JOURNEY
+  ============================================================ -->
+  <section class="section timeline" id="timeline">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">My Path</span>
+        <h2 class="section-title">Education &amp; Journey</h2>
+      </div>
+
+      <div class="timeline-track">
+
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2023 – 2027</span>
+            <h3>B.Tech in Information Technology</h3>
+            <p class="timeline-org">PSNA College of Engineering and Technology</p>
+            <p class="timeline-desc">Specializing in Full Stack Development and AI/ML. Actively competing in national hackathons, building AI systems, and leading campus organizations.</p>
+            <div class="timeline-tags">
+              <span>Full Stack</span><span>AI/ML</span><span>Hackathons</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2025</span>
+            <h3>Google Developers Bootcamp</h3>
+            <p class="timeline-org">GDC Chennai</p>
+            <p class="timeline-desc">Intensive developer program covering modern Google technologies, cloud computing, and developer best practices.</p>
+            <div class="timeline-tags">
+              <span>Google Cloud</span><span>Developer Tools</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2025</span>
+            <h3>🏆 2nd Place – Technovit'25</h3>
+            <p class="timeline-org">VIT Chennai</p>
+            <p class="timeline-desc">Secured 2nd position out of 50+ teams by delivering an AI-powered solution under 24-hour hackathon constraints.</p>
+            <div class="timeline-tags">
+              <span>AI</span><span>Hackathon</span><span>Team Leadership</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2025</span>
+            <h3>AI &amp; Networking Workshop</h3>
+            <p class="timeline-org">Juniper Networks — NIT Trichy</p>
+            <p class="timeline-desc">Enterprise-level training on AI integration with network systems, industry protocols, and advanced networking architectures.</p>
+            <div class="timeline-tags">
+              <span>AI</span><span>Networking</span><span>Juniper</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2022 – 2023</span>
+            <h3>Higher Secondary Education</h3>
+            <p class="timeline-org">MSP Solai Nadar Memorial Higher Secondary School</p>
+            <p class="timeline-desc">Strong academic foundation in science and mathematics, laying the groundwork for an engineering career.</p>
+            <div class="timeline-tags">
+              <span>Science</span><span>Mathematics</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT SECTION
+  ============================================================ -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Let's Work Together</h2>
+        <p class="section-sub">I'm open to internship opportunities, collaborative projects, and full-time roles. Whether you have a question or just want to say hi — my inbox is always open.</p>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Left: Info -->
+        <div class="contact-info reveal-left">
+          <div class="contact-item">
+            <div class="contact-icon-wrap"><i class="fas fa-envelope"></i></div>
+            <div>
+              <span class="contact-label">Email</span>
+              <a href="mailto:santhoshbalaji2005@gmail.com" class="contact-value">santhoshbalaji2005@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon-wrap"><i class="fas fa-phone"></i></div>
+            <div>
+              <span class="contact-label">Phone</span>
+              <a href="tel:+919345641578" class="contact-value">+91 93456 41578</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon-wrap"><i class="fab fa-linkedin"></i></div>
+            <div>
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://linkedin.com/in/santhosh-balaji" target="_blank" class="contact-value">linkedin.com/in/santhosh-balaji</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon-wrap"><i class="fab fa-github"></i></div>
+            <div>
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/Santhoshbalaji05" target="_blank" class="contact-value">github.com/Santhoshbalaji05</a>
+            </div>
+          </div>
+
+          <div class="social-row">
+            <a href="https://github.com/Santhoshbalaji05" target="_blank" class="social-btn" title="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://linkedin.com/in/santhosh-balaji" target="_blank" class="social-btn" title="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:santhoshbalaji2005@gmail.com" class="social-btn" title="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="contact-form-wrap reveal-right">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Internship Opportunity / Project Collaboration" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <span>Send Message</span> <i class="fas fa-paper-plane"></i>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="fas fa-check-circle"></i> Message sent! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="#home" class="footer-logo">
+          <span class="logo-bracket">&lt;</span>SB<span class="logo-bracket">/&gt;</span>
+        </a>
+        <p class="footer-copy">© 2025 Santhosh B. Crafted with <span class="heart">♥</span> and lots of ☕</p>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       SCROLL TO TOP
+  ============================================================ -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- Main JS -->
+  <script src="main.js"></script>
+</body>
+</html>
